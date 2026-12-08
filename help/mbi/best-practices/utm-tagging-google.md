@@ -41,29 +41,29 @@ ht-degree: 1%
 ---
 # UTM-Tracking
 
-`UTM`-Tracking ist eine Tagging-Konvention für URLs, mit der Sie analysieren können, woher Ihre Benutzer kommen. Wenn Sie sich die URLs ansehen, auf die Sie in den meisten Marketing-E-Mail- oder Banneranzeigen klicken, sehen Sie UTM-Tagging. Es sind diese langen Verbindungen, die mit Dingen wie `utm\_source` und `utm\_medium` enden.
+Das `UTM`-Tracking ist eine Tagging-Konvention für URLs, mit der Sie analysieren können, woher Ihre Benutzer kommen. Wenn Sie sich die URLs ansehen, auf die Sie in den meisten Marketing-E-Mail- oder Banneranzeigen klicken, sehen Sie UTM-Tagging. Es sind diese langen Links, die mit Dingen wie `utm\_source` und `utm\_medium` enden.
 
-[!DNL Google Analytics] verwendet `UTM`-Tagging, um herauszufinden, wo Ihr Traffic herkommt. Einige dieser Informationen stammen vom [HTTP Referrer](https://en.wikipedia.org/wiki/HTTP_referer) aber der Rest muss mit `UTM` Parametern angegeben werden. Wenn Sie `google adwords` oder `email marketing` sehen, bedeutet dies, dass diese `UTM` Parameter vom ursprünglichen Link-Klick aufgezeichnet und dann in den Cookies der Benutzer gespeichert werden. Von dort aus verwendet [!DNL Google Analytics] diese Daten, um [interessante Verhaltensweisen“ &#x200B;](../data-analyst/analysis/google-track-user-acq.md) Ihrer Site zuzuordnen. Wenn Sie verstehen, wofür diese Parameter bestimmt sind, können Sie verstehen, wie UTM-Tagging am besten eingerichtet und verwendet werden.
+[!DNL Google Analytics] verwendet `UTM`-Tags, um zu ermitteln, woher Ihr Traffic kommt. Einige dieser Informationen stammen vom [HTTP-Referrer](https://en.wikipedia.org/wiki/HTTP_referer), für den Rest müssen Sie jedoch `UTM` Parameter angeben. Wenn `google adwords` oder `email marketing` angezeigt wird, bedeutet dies, dass diese `UTM` Parameter vom ursprünglichen Link-Klick aufgezeichnet und dann in den Cookies der Benutzer gespeichert werden. Von dort aus verwendet [!DNL Google Analytics] diese Daten, um [interessante Verhaltensweisen](../data-analyst/analysis/google-track-user-acq.md) auf Ihrer Site zuzuordnen. Wenn Sie verstehen, wofür diese Parameter bestimmt sind, können Sie verstehen, wie UTM-Tagging am besten eingerichtet und verwendet werden.
 
 ## Best Practices für UTM-Tagging
 
-Im Folgenden sind die fünf wichtigsten Aspekte aufgeführt, die Sie beim Einrichten Ihrer URLs mit `UTM`-Tagging beachten müssen.
+Im Folgenden sind die fünf wichtigsten Aspekte aufgeführt, die Sie beim Einrichten Ihrer URLs mit dem Tagging `UTM` beachten müssen.
 
 ### &#x200B;1. Ziel ist es, jede URL zu taggen, die Sie steuern können, wenn sie auf Ihre Site kommt
 
-Jedes Mal, wenn Sie Personen bitten, auf einen Link zu klicken, sollten Sie `UTM` Tagging einrichten. Dazu gehören all Ihre E-Mail-Links (Ihr E-Mail-Dienstleister hat wahrscheinlich eine Möglichkeit, Ihre URLs automatisch zu taggen), Anzeigen-Links, Presseartikel, Blog-Posts.
+Jedes Mal, wenn Sie Personen bitten, auf einen Link zu klicken, sollten Sie das Tagging `UTM` einrichten. Dazu gehören all Ihre E-Mail-Links (Ihr E-Mail-Dienstleister hat wahrscheinlich eine Möglichkeit, Ihre URLs automatisch zu taggen), Anzeigen-Links, Presseartikel, Blog-Posts.
 
 ### &#x200B;2. Verwenden eines Tools zum Erstellen der URL
 
-`UTM`-getaggte URLs können umständlich sein. Anstatt zu versuchen, sie mit langer Hand zu tippen, verwenden Sie ein Tool [wie dieses](https://support.google.com/analytics/answer/1033867?hl=en), um Ihnen zu helfen. Dadurch wird sichergestellt, dass Sie alle sinnvollen Parameter zur URL hinzufügen und die URL kopieren und einfügen können. Um Social-Media-Links zu verwalten, bieten Tools wie [!DNL Hootsuite] die Option, allen Ihren Links benutzerdefinierte URL-Parameter hinzuzufügen.
+`UTM`-getaggte URLs können mühsam sein. Anstatt zu versuchen, sie mit der Hand zu tippen, verwenden Sie ein Tool [ wie dieses](https://support.google.com/analytics/answer/1033867?hl=en), um Ihnen zu helfen. Dadurch wird sichergestellt, dass Sie alle sinnvollen Parameter zur URL hinzufügen und die URL kopieren und einfügen können. Tools wie [!DNL Hootsuite] bieten zum Verwalten von Social-Media-Links die Option, allen Links benutzerdefinierte URL-Parameter hinzuzufügen.
 
 ### &#x200B;3. Achten Sie bei den Parameterwerten auf Groß- und Kleinschreibung.
 
-Beachten Sie, dass sich das Tag `utm\_source=adwords` von `utm\_source=Adwords` unterscheidet. Erwäge, alles kleingeschrieben zu machen.
+Beachten Sie, dass das Tag `utm\_source=adwords` ein anderes Tag ist als `utm\_source=Adwords`. Erwäge, alles kleingeschrieben zu machen.
 
 ### &#x200B;4. UTM-Parameterwerte in der Datenbank speichern
 
-Jedes Mal, wenn eine Transaktion oder ein Ereignis stattfindet, möchten Sie die Leistung Ihrer Marketing-Aktivitäten bewerten. Lesen Sie dazu die Werte der UTM-Parameterwerte aus dem [[!DNL Google Analytics] Cookie in Ihre Datenbank](../data-analyst/analysis/google-track-user-acq.md).
+Jedes Mal, wenn eine Transaktion oder ein Ereignis stattfindet, möchten Sie die Leistung Ihrer Marketing-Aktivitäten bewerten. Lesen Sie dazu die Werte der UTM-Parameterwerte aus dem Cookie [[!DNL Google Analytics]  in Ihre Datenbank](../data-analyst/analysis/google-track-user-acq.md).
 
 ### &#x200B;5. Denken Sie daran, wie Sie Kampagnen benennen
 
