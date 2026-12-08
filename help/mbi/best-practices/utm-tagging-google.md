@@ -55,7 +55,7 @@ Jedes Mal, wenn Sie Personen bitten, auf einen Link zu klicken, sollten Sie das 
 
 ### &#x200B;2. Verwenden eines Tools zum Erstellen der URL
 
-`UTM`-getaggte URLs können mühsam sein. Anstatt zu versuchen, sie mit der Hand zu tippen, verwenden Sie ein Tool [ wie dieses](https://support.google.com/analytics/answer/1033867?hl=en), um Ihnen zu helfen. Dadurch wird sichergestellt, dass Sie alle sinnvollen Parameter zur URL hinzufügen und die URL kopieren und einfügen können. Tools wie [!DNL Hootsuite] bieten zum Verwalten von Social-Media-Links die Option, allen Links benutzerdefinierte URL-Parameter hinzuzufügen.
+`UTM`-getaggte URLs können mühsam sein. Anstatt zu versuchen, sie mit der Hand zu tippen, verwenden Sie ein Tool [&#x200B; wie dieses](https://support.google.com/analytics/answer/1033867?hl=en), um Ihnen zu helfen. Dadurch wird sichergestellt, dass Sie alle sinnvollen Parameter zur URL hinzufügen und die URL kopieren und einfügen können. Tools wie [!DNL Hootsuite] bieten zum Verwalten von Social-Media-Links die Option, allen Links benutzerdefinierte URL-Parameter hinzuzufügen.
 
 ### &#x200B;3. Achten Sie bei den Parameterwerten auf Groß- und Kleinschreibung.
 
