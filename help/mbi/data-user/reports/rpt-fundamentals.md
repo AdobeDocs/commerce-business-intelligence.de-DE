@@ -107,7 +107,7 @@ Führen Sie hier die folgende Berechnung durch:
 
 _[SUMME von `Time between a customer's registration date and first purchase date`] / [Gesamtzahl der Kunden, die sich registriert und gekauft haben]_
 
-Und Sie möchten sehen, dass diese Berechnung über die Zeit, oder den Trend, eingezeichnet wird basierend auf dem Registrierungsdatum eines Kunden. So erstellen Sie diese Metrik](../../data-user/reports/ess-manage-data-metrics.md) in [!DNL Commerce Intelligence]:[
+Und Sie möchten sehen, dass diese Berechnung über die Zeit, oder den Trend, eingezeichnet wird basierend auf dem Registrierungsdatum eines Kunden. So erstellen Sie diese Metrik[&#128279;](../../data-user/reports/ess-manage-data-metrics.md) in [!DNL Commerce Intelligence]:
 
 1. Wechseln Sie zu **[!UICONTROL Data]** und wählen Sie die Registerkarte `Metrics` aus.
 1. Klicken Sie auf **[!UICONTROL Add New Metric]** und wählen Sie die Tabelle `user` aus (in der Sie die Dimensionen oben erstellt haben).
